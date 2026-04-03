@@ -1,0 +1,3023 @@
+<?xml version="1.0"?>
+<Ontology xmlns="http://www.w3.org/2002/07/owl#"
+     xml:base="https://w3id.org/hi-ontology#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     ontologyIRI="https://w3id.org/hi-ontology#">
+    <Prefix name="" IRI="https://w3id.org/hi-ontology#"/>
+    <Prefix name="dc" IRI="http://purl.org/dc/terms/"/>
+    <Prefix name="hi" IRI="https://w3id.org/hi-ontology#"/>
+    <Prefix name="ns" IRI="http://www.w3.org/2003/06/sw-vocab-status/ns#"/>
+    <Prefix name="owl" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Prefix name="rdf" IRI="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>
+    <Prefix name="wot" IRI="http://xmlns.com/wot/0.1/"/>
+    <Prefix name="xml" IRI="http://www.w3.org/XML/1998/namespace"/>
+    <Prefix name="xsd" IRI="http://www.w3.org/2001/XMLSchema#"/>
+    <Prefix name="dc11" IRI="http://purl.org/dc/elements/1.1/"/>
+    <Prefix name="foaf" IRI="http://xmlns.com/foaf/0.1/"/>
+    <Prefix name="hcio" IRI="http://nemo.ufes.br/hcion-extract#"/>
+    <Prefix name="prov" IRI="http://www.w3.org/ns/prov#"/>
+    <Prefix name="rdfs" IRI="http://www.w3.org/2000/01/rdf-schema#"/>
+    <Prefix name="skos" IRI="http://www.w3.org/2004/02/skos/core#"/>
+    <Prefix name="schema" IRI="http://schema.org/"/>
+    <Import>http://nemo.ufes.br/hcion-extract</Import>
+    <Import>http://www.w3.org/ns/prov-o#</Import>
+    <Import>http://xmlns.com/foaf/0.1/</Import>
+    <Annotation>
+        <AnnotationProperty abbreviatedIRI="dc11:description"/>
+        <Literal xml:lang="en">A simplified Hybrid Intelligence Ontology covering research papers and scenarios on trust calibration, social AI, XAI, and long-term memory systems.</Literal>
+    </Annotation>
+    <Annotation>
+        <AnnotationProperty abbreviatedIRI="dc11:license"/>
+        <IRI>https://creativecommons.org/licenses/by/4.0/</IRI>
+    </Annotation>
+    <Annotation>
+        <AnnotationProperty abbreviatedIRI="dc11:title"/>
+        <Literal xml:lang="en">Hybrid Intelligence (HI) Ontology</Literal>
+    </Annotation>
+    <Annotation>
+        <AnnotationProperty abbreviatedIRI="dc:created"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#date">2025-03-01</Literal>
+    </Annotation>
+    <Annotation>
+        <AnnotationProperty abbreviatedIRI="owl:versionInfo"/>
+        <Literal>2.0.0</Literal>
+    </Annotation>
+    <Declaration>
+        <Class abbreviatedIRI="hcio:Measure"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="AIComponent"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="Agent"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="Article"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="ArtificialAgent"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="Author"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="BrainAgePredictionModel"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="CalibratedTrust"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="Country"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="Dataset"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="EEGFeature"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="EndUser"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="FLASHRadiotherapy"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="GraphMemorySystem"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="HumanAgent"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="HumanCenteredDesign"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="MachineLearning"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="MemorySystem"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="MinibeamRadiotherapy"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="Model"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="OutcomeMeasure"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="OverTrust"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="Participant"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="Questionnaire"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="RadiotherapyTechnique"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="ResearchDesign"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="ResearchProject"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="Scenario"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="TechnicalComponent"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="Tool"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="TrustCalibrationDimension"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="UnderTrust"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="XAI"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="authorOf"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="examines"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="hasComponent"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="hasDataset"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="hasMainSubject"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="hasMemorySystem"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="hasOutcomeMeasure"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="hasParticipant"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="hasResearchDesign"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="hasTrustCalibrationDimension"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="investigatesTechnique"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="participatesIn"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="usedBy"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="usesModel"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="usesTool"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="writtenBy"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="writtenIn"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="hasAccuracy"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="hasF1Score"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Author_AbdullahTutul"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Author_AldoTestino"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Author_AlessandraRetico"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Author_AngelaLombardi"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Author_AntoninoFormuso"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Author_BoZhou"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Author_CamillaScapicchio"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Author_CarmeloArdito"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Author_ChaohuiGuo"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Author_ChenxuHao"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Author_DanielGeissler"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Author_DavidHabusch"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Author_DavideDellAnna"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Author_EnricoMazzoni"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Author_EugenioDiSciascio"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Author_GiuseppeFasano"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Author_JakobKarolus"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Author_JasperVanDerWaa"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Author_JuliaHirschberg"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Author_LarsKrupp"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Author_LivZiegfeld"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Author_MariaDeBonis"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Author_MarkNeerincx"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Author_MatteoFabbri"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Author_MichelKlein"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Author_MyrtheTielman"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Author_PaulLukowicz"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Author_SarahLevitan"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Author_ShihanWang"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Author_SilviaArezzini"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Author_SimoneLossano"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Author_TheodoraChaspari"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Author_TommasoDiNoia"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Author_VishalBanwari"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Component_AdaptiveLearning"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Component_DNN"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Component_DSS"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Component_DataSynthesisAI"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Component_EEGAnalysis"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Component_EmpathicAI"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Component_GenerativeAI"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Component_GraphMemory"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Component_KnowledgeDistillation"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Component_KnowledgeGraph"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Component_LatentSpaceVisualization"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Component_LiteratureReviewAI"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Component_MultimodalPresentation"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Component_NetworkAnalysisAI"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Component_ObservationCollection"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Component_RecommenderSystem"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Component_ReinforcementLearning"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Component_RobotInterface"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Component_SHAP"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Component_SupervisedLearning"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Component_TeamCoordination"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Component_WebInterface"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Country_Germany"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Country_Italy"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Country_Netherlands"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Country_USA"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Dataset_CIFAR10"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Dataset_CXDCorpus"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Dataset_LongMemo5"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Dataset_PAMAP2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Design_CollaborativeLearning"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Design_FocusGroup"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Design_Questionnaire_NASATLX"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Design_Questionnaire_UMUX"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Design_ThinkAloud"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Design_UserStudy"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Design_ValueSensitive"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Measure_ChildConfidence"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Measure_ClinicalOutcomes"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Measure_DrugEfficacy"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Measure_Interpretability"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Measure_LearningOutcome"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Measure_LifestyleManagement"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Measure_ModelAccuracy"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Measure_Motivation"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Measure_ScientificRobustness"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Measure_TeamSatisfaction"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Measure_Usability"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Memory_GraphBased"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Memory_GraphMemo"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Model_BrainAgeDNN"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Model_CIFAR10Classifier"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Model_ExplainableBoosting"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Model_PAMAP2Classifier"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Paper1_BrainAgePrediction"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Paper2_SocialAI"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Paper3_Radiotherapy"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Paper4_Recommendations"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Paper5_TrustEEG"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Paper6_ChatbotMemory"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Paper7_HILL"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Project_BrainAgePrediction"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Project_HILL"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Project_LifestyleManagement"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Project_MemorySystems"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Project_RadiotherapyResearch"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Project_SAPFramework"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Project_TrustCalibration"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Scenario1_DrugDiscovery"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Scenario2_AlexLearning"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Scenario3_RobotMediatedLearning"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Technique_FLASH"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Technique_Minibeam"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Tool_BrainAgePredictor"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Tool_CDLM"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Tool_CoordinatingRobot"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Tool_DrugDiscoveryAI"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Tool_GraphMemo"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Tool_HILL"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Tool_LearningRobot"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Tool_RadiotherapyFramework"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Tool_SAPFramework"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Tool_TrustAssessment"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Trust_Calibrated"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Trust_Over"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Trust_Under"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="User_Alex"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="User_Child"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="User_EducationalTherapist"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="User_MLPractitioners"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="User_Neurologists"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="User_Parents"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="User_Patients"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="User_RemedialTeacher"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="User_Scientists"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty abbreviatedIRI="dc11:description"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty abbreviatedIRI="dc11:license"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty abbreviatedIRI="dc11:title"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty abbreviatedIRI="dc:created"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty abbreviatedIRI="schema:name"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty abbreviatedIRI="skos:exactMatch"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty abbreviatedIRI="skos:prefLabel"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty abbreviatedIRI="prov:wasAssociatedWith"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty abbreviatedIRI="prov:wasAttributedTo"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty abbreviatedIRI="prov:wasGeneratedBy"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty abbreviatedIRI="foaf:firstName"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty abbreviatedIRI="foaf:surname"/>
+    </Declaration>
+    <Declaration>
+        <Datatype abbreviatedIRI="xsd:date"/>
+    </Declaration>
+    <SubClassOf>
+        <Class IRI="AIComponent"/>
+        <Class IRI="TechnicalComponent"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="Article"/>
+        <Class abbreviatedIRI="prov:Entity"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="Article"/>
+        <ObjectMinCardinality cardinality="1">
+            <ObjectProperty IRI="writtenBy"/>
+            <Class IRI="Author"/>
+        </ObjectMinCardinality>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="Article"/>
+        <ObjectMinCardinality cardinality="1">
+            <ObjectProperty IRI="writtenIn"/>
+            <Class IRI="Country"/>
+        </ObjectMinCardinality>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="ArtificialAgent"/>
+        <Class IRI="Agent"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="Author"/>
+        <Class abbreviatedIRI="foaf:Person"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="BrainAgePredictionModel"/>
+        <Class IRI="Model"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="CalibratedTrust"/>
+        <Class IRI="TrustCalibrationDimension"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="Dataset"/>
+        <Class abbreviatedIRI="prov:Entity"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="EEGFeature"/>
+        <Class abbreviatedIRI="hcio:Measure"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="EndUser"/>
+        <Class abbreviatedIRI="foaf:Person"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="FLASHRadiotherapy"/>
+        <Class IRI="RadiotherapyTechnique"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="GraphMemorySystem"/>
+        <Class IRI="MemorySystem"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="HumanAgent"/>
+        <Class IRI="Agent"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="HumanCenteredDesign"/>
+        <Class IRI="ResearchDesign"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="MachineLearning"/>
+        <Class IRI="AIComponent"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="MemorySystem"/>
+        <Class IRI="TechnicalComponent"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="MinibeamRadiotherapy"/>
+        <Class IRI="RadiotherapyTechnique"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="Model"/>
+        <Class abbreviatedIRI="prov:Entity"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="OverTrust"/>
+        <Class IRI="TrustCalibrationDimension"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="Participant"/>
+        <Class abbreviatedIRI="foaf:Person"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="Questionnaire"/>
+        <Class IRI="ResearchDesign"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="ResearchProject"/>
+        <Class abbreviatedIRI="prov:Activity"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="Scenario"/>
+        <Class abbreviatedIRI="prov:Entity"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="Tool"/>
+        <Class IRI="ArtificialAgent"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="UnderTrust"/>
+        <Class IRI="TrustCalibrationDimension"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="XAI"/>
+        <Class IRI="AIComponent"/>
+    </SubClassOf>
+    <DisjointClasses>
+        <Class IRI="ArtificialAgent"/>
+        <Class IRI="HumanAgent"/>
+    </DisjointClasses>
+    <ClassAssertion>
+        <Class IRI="Author"/>
+        <NamedIndividual IRI="Author_AbdullahTutul"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Author"/>
+        <NamedIndividual IRI="Author_AldoTestino"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Author"/>
+        <NamedIndividual IRI="Author_AlessandraRetico"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Author"/>
+        <NamedIndividual IRI="Author_AngelaLombardi"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Author"/>
+        <NamedIndividual IRI="Author_AntoninoFormuso"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Author"/>
+        <NamedIndividual IRI="Author_BoZhou"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Author"/>
+        <NamedIndividual IRI="Author_CamillaScapicchio"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Author"/>
+        <NamedIndividual IRI="Author_CarmeloArdito"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Author"/>
+        <NamedIndividual IRI="Author_ChaohuiGuo"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Author"/>
+        <NamedIndividual IRI="Author_ChenxuHao"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Author"/>
+        <NamedIndividual IRI="Author_DanielGeissler"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Author"/>
+        <NamedIndividual IRI="Author_DavidHabusch"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Author"/>
+        <NamedIndividual IRI="Author_DavideDellAnna"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Author"/>
+        <NamedIndividual IRI="Author_EnricoMazzoni"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Author"/>
+        <NamedIndividual IRI="Author_EugenioDiSciascio"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Author"/>
+        <NamedIndividual IRI="Author_GiuseppeFasano"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Author"/>
+        <NamedIndividual IRI="Author_JakobKarolus"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Author"/>
+        <NamedIndividual IRI="Author_JasperVanDerWaa"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Author"/>
+        <NamedIndividual IRI="Author_JuliaHirschberg"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Author"/>
+        <NamedIndividual IRI="Author_LarsKrupp"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Author"/>
+        <NamedIndividual IRI="Author_LivZiegfeld"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Author"/>
+        <NamedIndividual IRI="Author_MariaDeBonis"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Author"/>
+        <NamedIndividual IRI="Author_MarkNeerincx"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Author"/>
+        <NamedIndividual IRI="Author_MatteoFabbri"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Author"/>
+        <NamedIndividual IRI="Author_MichelKlein"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Author"/>
+        <NamedIndividual IRI="Author_MyrtheTielman"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Author"/>
+        <NamedIndividual IRI="Author_PaulLukowicz"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Author"/>
+        <NamedIndividual IRI="Author_SarahLevitan"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Author"/>
+        <NamedIndividual IRI="Author_ShihanWang"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Author"/>
+        <NamedIndividual IRI="Author_SilviaArezzini"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Author"/>
+        <NamedIndividual IRI="Author_SimoneLossano"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Author"/>
+        <NamedIndividual IRI="Author_TheodoraChaspari"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Author"/>
+        <NamedIndividual IRI="Author_TommasoDiNoia"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Author"/>
+        <NamedIndividual IRI="Author_VishalBanwari"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="MachineLearning"/>
+        <NamedIndividual IRI="Component_AdaptiveLearning"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="MachineLearning"/>
+        <NamedIndividual IRI="Component_DNN"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="AIComponent"/>
+        <NamedIndividual IRI="Component_DSS"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="AIComponent"/>
+        <NamedIndividual IRI="Component_DataSynthesisAI"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="TechnicalComponent"/>
+        <NamedIndividual IRI="Component_EEGAnalysis"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="AIComponent"/>
+        <NamedIndividual IRI="Component_EmpathicAI"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="AIComponent"/>
+        <NamedIndividual IRI="Component_GenerativeAI"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="MemorySystem"/>
+        <NamedIndividual IRI="Component_GraphMemory"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="MachineLearning"/>
+        <NamedIndividual IRI="Component_KnowledgeDistillation"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="TechnicalComponent"/>
+        <NamedIndividual IRI="Component_KnowledgeGraph"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="TechnicalComponent"/>
+        <NamedIndividual IRI="Component_LatentSpaceVisualization"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="AIComponent"/>
+        <NamedIndividual IRI="Component_LiteratureReviewAI"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="TechnicalComponent"/>
+        <NamedIndividual IRI="Component_MultimodalPresentation"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="AIComponent"/>
+        <NamedIndividual IRI="Component_NetworkAnalysisAI"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="TechnicalComponent"/>
+        <NamedIndividual IRI="Component_ObservationCollection"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="AIComponent"/>
+        <NamedIndividual IRI="Component_RecommenderSystem"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="MachineLearning"/>
+        <NamedIndividual IRI="Component_ReinforcementLearning"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="TechnicalComponent"/>
+        <NamedIndividual IRI="Component_RobotInterface"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="XAI"/>
+        <NamedIndividual IRI="Component_SHAP"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="MachineLearning"/>
+        <NamedIndividual IRI="Component_SupervisedLearning"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="AIComponent"/>
+        <NamedIndividual IRI="Component_TeamCoordination"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="TechnicalComponent"/>
+        <NamedIndividual IRI="Component_WebInterface"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Country"/>
+        <NamedIndividual IRI="Country_Germany"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Country"/>
+        <NamedIndividual IRI="Country_Italy"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Country"/>
+        <NamedIndividual IRI="Country_Netherlands"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Country"/>
+        <NamedIndividual IRI="Country_USA"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Dataset"/>
+        <NamedIndividual IRI="Dataset_CIFAR10"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Dataset"/>
+        <NamedIndividual IRI="Dataset_CXDCorpus"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Dataset"/>
+        <NamedIndividual IRI="Dataset_LongMemo5"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Dataset"/>
+        <NamedIndividual IRI="Dataset_PAMAP2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="HumanCenteredDesign"/>
+        <NamedIndividual IRI="Design_CollaborativeLearning"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="HumanCenteredDesign"/>
+        <NamedIndividual IRI="Design_FocusGroup"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Questionnaire"/>
+        <NamedIndividual IRI="Design_Questionnaire_NASATLX"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Questionnaire"/>
+        <NamedIndividual IRI="Design_Questionnaire_UMUX"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="HumanCenteredDesign"/>
+        <NamedIndividual IRI="Design_ThinkAloud"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="HumanCenteredDesign"/>
+        <NamedIndividual IRI="Design_UserStudy"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="ResearchDesign"/>
+        <NamedIndividual IRI="Design_ValueSensitive"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="OutcomeMeasure"/>
+        <NamedIndividual IRI="Measure_ChildConfidence"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="OutcomeMeasure"/>
+        <NamedIndividual IRI="Measure_ClinicalOutcomes"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="OutcomeMeasure"/>
+        <NamedIndividual IRI="Measure_DrugEfficacy"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="OutcomeMeasure"/>
+        <NamedIndividual IRI="Measure_Interpretability"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="OutcomeMeasure"/>
+        <NamedIndividual IRI="Measure_LearningOutcome"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="OutcomeMeasure"/>
+        <NamedIndividual IRI="Measure_LifestyleManagement"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="OutcomeMeasure"/>
+        <NamedIndividual IRI="Measure_ModelAccuracy"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="OutcomeMeasure"/>
+        <NamedIndividual IRI="Measure_Motivation"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="OutcomeMeasure"/>
+        <NamedIndividual IRI="Measure_ScientificRobustness"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="OutcomeMeasure"/>
+        <NamedIndividual IRI="Measure_TeamSatisfaction"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="OutcomeMeasure"/>
+        <NamedIndividual IRI="Measure_Usability"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="GraphMemorySystem"/>
+        <NamedIndividual IRI="Memory_GraphBased"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="GraphMemorySystem"/>
+        <NamedIndividual IRI="Memory_GraphMemo"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="BrainAgePredictionModel"/>
+        <NamedIndividual IRI="Model_BrainAgeDNN"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Model"/>
+        <NamedIndividual IRI="Model_CIFAR10Classifier"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Model"/>
+        <NamedIndividual IRI="Model_ExplainableBoosting"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Model"/>
+        <NamedIndividual IRI="Model_PAMAP2Classifier"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Article"/>
+        <NamedIndividual IRI="Paper1_BrainAgePrediction"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Article"/>
+        <NamedIndividual IRI="Paper2_SocialAI"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Article"/>
+        <NamedIndividual IRI="Paper3_Radiotherapy"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Article"/>
+        <NamedIndividual IRI="Paper4_Recommendations"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Article"/>
+        <NamedIndividual IRI="Paper5_TrustEEG"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Article"/>
+        <NamedIndividual IRI="Paper6_ChatbotMemory"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Article"/>
+        <NamedIndividual IRI="Paper7_HILL"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="ResearchProject"/>
+        <NamedIndividual IRI="Project_BrainAgePrediction"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="ResearchProject"/>
+        <NamedIndividual IRI="Project_HILL"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="ResearchProject"/>
+        <NamedIndividual IRI="Project_LifestyleManagement"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="ResearchProject"/>
+        <NamedIndividual IRI="Project_MemorySystems"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="ResearchProject"/>
+        <NamedIndividual IRI="Project_RadiotherapyResearch"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="ResearchProject"/>
+        <NamedIndividual IRI="Project_SAPFramework"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="ResearchProject"/>
+        <NamedIndividual IRI="Project_TrustCalibration"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="ResearchProject"/>
+        <NamedIndividual IRI="Scenario1_DrugDiscovery"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="ResearchProject"/>
+        <NamedIndividual IRI="Scenario2_AlexLearning"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="ResearchProject"/>
+        <NamedIndividual IRI="Scenario3_RobotMediatedLearning"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="FLASHRadiotherapy"/>
+        <NamedIndividual IRI="Technique_FLASH"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="MinibeamRadiotherapy"/>
+        <NamedIndividual IRI="Technique_Minibeam"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Tool"/>
+        <NamedIndividual IRI="Tool_BrainAgePredictor"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Tool"/>
+        <NamedIndividual IRI="Tool_CDLM"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Tool"/>
+        <NamedIndividual IRI="Tool_CoordinatingRobot"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Tool"/>
+        <NamedIndividual IRI="Tool_DrugDiscoveryAI"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Tool"/>
+        <NamedIndividual IRI="Tool_GraphMemo"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Tool"/>
+        <NamedIndividual IRI="Tool_HILL"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Tool"/>
+        <NamedIndividual IRI="Tool_LearningRobot"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Tool"/>
+        <NamedIndividual IRI="Tool_RadiotherapyFramework"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Tool"/>
+        <NamedIndividual IRI="Tool_SAPFramework"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Tool"/>
+        <NamedIndividual IRI="Tool_TrustAssessment"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="CalibratedTrust"/>
+        <NamedIndividual IRI="Trust_Calibrated"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="OverTrust"/>
+        <NamedIndividual IRI="Trust_Over"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="UnderTrust"/>
+        <NamedIndividual IRI="Trust_Under"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="EndUser"/>
+        <NamedIndividual IRI="User_MLPractitioners"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="EndUser"/>
+        <NamedIndividual IRI="User_Neurologists"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="EndUser"/>
+        <NamedIndividual IRI="User_Patients"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="EndUser"/>
+        <NamedIndividual IRI="User_Scientists"/>
+    </ClassAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasMainSubject"/>
+        <NamedIndividual IRI="Paper1_BrainAgePrediction"/>
+        <NamedIndividual IRI="Project_BrainAgePrediction"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="writtenBy"/>
+        <NamedIndividual IRI="Paper1_BrainAgePrediction"/>
+        <NamedIndividual IRI="Author_AldoTestino"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="writtenBy"/>
+        <NamedIndividual IRI="Paper1_BrainAgePrediction"/>
+        <NamedIndividual IRI="Author_AngelaLombardi"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="writtenBy"/>
+        <NamedIndividual IRI="Paper1_BrainAgePrediction"/>
+        <NamedIndividual IRI="Author_CarmeloArdito"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="writtenBy"/>
+        <NamedIndividual IRI="Paper1_BrainAgePrediction"/>
+        <NamedIndividual IRI="Author_EugenioDiSciascio"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="writtenBy"/>
+        <NamedIndividual IRI="Paper1_BrainAgePrediction"/>
+        <NamedIndividual IRI="Author_GiuseppeFasano"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="writtenBy"/>
+        <NamedIndividual IRI="Paper1_BrainAgePrediction"/>
+        <NamedIndividual IRI="Author_MariaDeBonis"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="writtenBy"/>
+        <NamedIndividual IRI="Paper1_BrainAgePrediction"/>
+        <NamedIndividual IRI="Author_TommasoDiNoia"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="writtenIn"/>
+        <NamedIndividual IRI="Paper1_BrainAgePrediction"/>
+        <NamedIndividual IRI="Country_Italy"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasMainSubject"/>
+        <NamedIndividual IRI="Paper2_SocialAI"/>
+        <NamedIndividual IRI="Project_LifestyleManagement"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="writtenBy"/>
+        <NamedIndividual IRI="Paper2_SocialAI"/>
+        <NamedIndividual IRI="Author_ChenxuHao"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="writtenBy"/>
+        <NamedIndividual IRI="Paper2_SocialAI"/>
+        <NamedIndividual IRI="Author_DavideDellAnna"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="writtenBy"/>
+        <NamedIndividual IRI="Paper2_SocialAI"/>
+        <NamedIndividual IRI="Author_JasperVanDerWaa"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="writtenBy"/>
+        <NamedIndividual IRI="Paper2_SocialAI"/>
+        <NamedIndividual IRI="Author_LivZiegfeld"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="writtenBy"/>
+        <NamedIndividual IRI="Paper2_SocialAI"/>
+        <NamedIndividual IRI="Author_MarkNeerincx"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="writtenBy"/>
+        <NamedIndividual IRI="Paper2_SocialAI"/>
+        <NamedIndividual IRI="Author_MyrtheTielman"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="writtenBy"/>
+        <NamedIndividual IRI="Paper2_SocialAI"/>
+        <NamedIndividual IRI="Author_ShihanWang"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="writtenIn"/>
+        <NamedIndividual IRI="Paper2_SocialAI"/>
+        <NamedIndividual IRI="Country_Netherlands"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasMainSubject"/>
+        <NamedIndividual IRI="Paper3_Radiotherapy"/>
+        <NamedIndividual IRI="Project_RadiotherapyResearch"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="writtenBy"/>
+        <NamedIndividual IRI="Paper3_Radiotherapy"/>
+        <NamedIndividual IRI="Author_AlessandraRetico"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="writtenBy"/>
+        <NamedIndividual IRI="Paper3_Radiotherapy"/>
+        <NamedIndividual IRI="Author_AntoninoFormuso"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="writtenBy"/>
+        <NamedIndividual IRI="Paper3_Radiotherapy"/>
+        <NamedIndividual IRI="Author_CamillaScapicchio"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="writtenBy"/>
+        <NamedIndividual IRI="Paper3_Radiotherapy"/>
+        <NamedIndividual IRI="Author_EnricoMazzoni"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="writtenBy"/>
+        <NamedIndividual IRI="Paper3_Radiotherapy"/>
+        <NamedIndividual IRI="Author_SilviaArezzini"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="writtenBy"/>
+        <NamedIndividual IRI="Paper3_Radiotherapy"/>
+        <NamedIndividual IRI="Author_SimoneLossano"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="writtenIn"/>
+        <NamedIndividual IRI="Paper3_Radiotherapy"/>
+        <NamedIndividual IRI="Country_Italy"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasMainSubject"/>
+        <NamedIndividual IRI="Paper4_Recommendations"/>
+        <NamedIndividual IRI="Project_SAPFramework"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="writtenBy"/>
+        <NamedIndividual IRI="Paper4_Recommendations"/>
+        <NamedIndividual IRI="Author_MatteoFabbri"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="writtenIn"/>
+        <NamedIndividual IRI="Paper4_Recommendations"/>
+        <NamedIndividual IRI="Country_Italy"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasMainSubject"/>
+        <NamedIndividual IRI="Paper5_TrustEEG"/>
+        <NamedIndividual IRI="Project_TrustCalibration"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="writtenBy"/>
+        <NamedIndividual IRI="Paper5_TrustEEG"/>
+        <NamedIndividual IRI="Author_AbdullahTutul"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="writtenBy"/>
+        <NamedIndividual IRI="Paper5_TrustEEG"/>
+        <NamedIndividual IRI="Author_JuliaHirschberg"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="writtenBy"/>
+        <NamedIndividual IRI="Paper5_TrustEEG"/>
+        <NamedIndividual IRI="Author_SarahLevitan"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="writtenBy"/>
+        <NamedIndividual IRI="Paper5_TrustEEG"/>
+        <NamedIndividual IRI="Author_TheodoraChaspari"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="writtenIn"/>
+        <NamedIndividual IRI="Paper5_TrustEEG"/>
+        <NamedIndividual IRI="Country_USA"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasMainSubject"/>
+        <NamedIndividual IRI="Paper6_ChatbotMemory"/>
+        <NamedIndividual IRI="Project_MemorySystems"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="writtenBy"/>
+        <NamedIndividual IRI="Paper6_ChatbotMemory"/>
+        <NamedIndividual IRI="Author_ChaohuiGuo"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="writtenBy"/>
+        <NamedIndividual IRI="Paper6_ChatbotMemory"/>
+        <NamedIndividual IRI="Author_MichelKlein"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="writtenIn"/>
+        <NamedIndividual IRI="Paper6_ChatbotMemory"/>
+        <NamedIndividual IRI="Country_Netherlands"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasMainSubject"/>
+        <NamedIndividual IRI="Paper7_HILL"/>
+        <NamedIndividual IRI="Project_HILL"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="writtenBy"/>
+        <NamedIndividual IRI="Paper7_HILL"/>
+        <NamedIndividual IRI="Author_BoZhou"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="writtenBy"/>
+        <NamedIndividual IRI="Paper7_HILL"/>
+        <NamedIndividual IRI="Author_DanielGeissler"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="writtenBy"/>
+        <NamedIndividual IRI="Paper7_HILL"/>
+        <NamedIndividual IRI="Author_DavidHabusch"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="writtenBy"/>
+        <NamedIndividual IRI="Paper7_HILL"/>
+        <NamedIndividual IRI="Author_JakobKarolus"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="writtenBy"/>
+        <NamedIndividual IRI="Paper7_HILL"/>
+        <NamedIndividual IRI="Author_LarsKrupp"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="writtenBy"/>
+        <NamedIndividual IRI="Paper7_HILL"/>
+        <NamedIndividual IRI="Author_PaulLukowicz"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="writtenBy"/>
+        <NamedIndividual IRI="Paper7_HILL"/>
+        <NamedIndividual IRI="Author_VishalBanwari"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="writtenIn"/>
+        <NamedIndividual IRI="Paper7_HILL"/>
+        <NamedIndividual IRI="Country_Germany"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="examines"/>
+        <NamedIndividual IRI="Project_BrainAgePrediction"/>
+        <NamedIndividual IRI="Tool_BrainAgePredictor"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasComponent"/>
+        <NamedIndividual IRI="Project_BrainAgePrediction"/>
+        <NamedIndividual IRI="Component_DNN"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasComponent"/>
+        <NamedIndividual IRI="Project_BrainAgePrediction"/>
+        <NamedIndividual IRI="Component_SHAP"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasComponent"/>
+        <NamedIndividual IRI="Project_BrainAgePrediction"/>
+        <NamedIndividual IRI="Component_WebInterface"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasOutcomeMeasure"/>
+        <NamedIndividual IRI="Project_BrainAgePrediction"/>
+        <NamedIndividual IRI="Measure_Interpretability"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasOutcomeMeasure"/>
+        <NamedIndividual IRI="Project_BrainAgePrediction"/>
+        <NamedIndividual IRI="Measure_Usability"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasResearchDesign"/>
+        <NamedIndividual IRI="Project_BrainAgePrediction"/>
+        <NamedIndividual IRI="Design_FocusGroup"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasResearchDesign"/>
+        <NamedIndividual IRI="Project_BrainAgePrediction"/>
+        <NamedIndividual IRI="Design_Questionnaire_NASATLX"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasResearchDesign"/>
+        <NamedIndividual IRI="Project_BrainAgePrediction"/>
+        <NamedIndividual IRI="Design_Questionnaire_UMUX"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasResearchDesign"/>
+        <NamedIndividual IRI="Project_BrainAgePrediction"/>
+        <NamedIndividual IRI="Design_ThinkAloud"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="examines"/>
+        <NamedIndividual IRI="Project_HILL"/>
+        <NamedIndividual IRI="Tool_HILL"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasComponent"/>
+        <NamedIndividual IRI="Project_HILL"/>
+        <NamedIndividual IRI="Component_KnowledgeDistillation"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasComponent"/>
+        <NamedIndividual IRI="Project_HILL"/>
+        <NamedIndividual IRI="Component_LatentSpaceVisualization"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasDataset"/>
+        <NamedIndividual IRI="Project_HILL"/>
+        <NamedIndividual IRI="Dataset_CIFAR10"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasDataset"/>
+        <NamedIndividual IRI="Project_HILL"/>
+        <NamedIndividual IRI="Dataset_PAMAP2"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasOutcomeMeasure"/>
+        <NamedIndividual IRI="Project_HILL"/>
+        <NamedIndividual IRI="Measure_ModelAccuracy"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasOutcomeMeasure"/>
+        <NamedIndividual IRI="Project_HILL"/>
+        <NamedIndividual IRI="Measure_Usability"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasResearchDesign"/>
+        <NamedIndividual IRI="Project_HILL"/>
+        <NamedIndividual IRI="Design_Questionnaire_NASATLX"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasResearchDesign"/>
+        <NamedIndividual IRI="Project_HILL"/>
+        <NamedIndividual IRI="Design_Questionnaire_UMUX"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasResearchDesign"/>
+        <NamedIndividual IRI="Project_HILL"/>
+        <NamedIndividual IRI="Design_ThinkAloud"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasResearchDesign"/>
+        <NamedIndividual IRI="Project_HILL"/>
+        <NamedIndividual IRI="Design_UserStudy"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="examines"/>
+        <NamedIndividual IRI="Project_LifestyleManagement"/>
+        <NamedIndividual IRI="Tool_CDLM"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasComponent"/>
+        <NamedIndividual IRI="Project_LifestyleManagement"/>
+        <NamedIndividual IRI="Component_DSS"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasComponent"/>
+        <NamedIndividual IRI="Project_LifestyleManagement"/>
+        <NamedIndividual IRI="Component_KnowledgeGraph"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasComponent"/>
+        <NamedIndividual IRI="Project_LifestyleManagement"/>
+        <NamedIndividual IRI="Component_ReinforcementLearning"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasComponent"/>
+        <NamedIndividual IRI="Project_LifestyleManagement"/>
+        <NamedIndividual IRI="Component_SupervisedLearning"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasOutcomeMeasure"/>
+        <NamedIndividual IRI="Project_LifestyleManagement"/>
+        <NamedIndividual IRI="Measure_LifestyleManagement"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasResearchDesign"/>
+        <NamedIndividual IRI="Project_LifestyleManagement"/>
+        <NamedIndividual IRI="Design_ValueSensitive"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="examines"/>
+        <NamedIndividual IRI="Project_MemorySystems"/>
+        <NamedIndividual IRI="Tool_GraphMemo"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasComponent"/>
+        <NamedIndividual IRI="Project_MemorySystems"/>
+        <NamedIndividual IRI="Component_GraphMemory"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasDataset"/>
+        <NamedIndividual IRI="Project_MemorySystems"/>
+        <NamedIndividual IRI="Dataset_LongMemo5"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="examines"/>
+        <NamedIndividual IRI="Project_RadiotherapyResearch"/>
+        <NamedIndividual IRI="Tool_RadiotherapyFramework"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasComponent"/>
+        <NamedIndividual IRI="Project_RadiotherapyResearch"/>
+        <NamedIndividual IRI="Component_GenerativeAI"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasOutcomeMeasure"/>
+        <NamedIndividual IRI="Project_RadiotherapyResearch"/>
+        <NamedIndividual IRI="Measure_ClinicalOutcomes"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="investigatesTechnique"/>
+        <NamedIndividual IRI="Project_RadiotherapyResearch"/>
+        <NamedIndividual IRI="Technique_FLASH"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="investigatesTechnique"/>
+        <NamedIndividual IRI="Project_RadiotherapyResearch"/>
+        <NamedIndividual IRI="Technique_Minibeam"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="examines"/>
+        <NamedIndividual IRI="Project_SAPFramework"/>
+        <NamedIndividual IRI="Tool_SAPFramework"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasComponent"/>
+        <NamedIndividual IRI="Project_SAPFramework"/>
+        <NamedIndividual IRI="Component_DSS"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasComponent"/>
+        <NamedIndividual IRI="Project_SAPFramework"/>
+        <NamedIndividual IRI="Component_RecommenderSystem"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="examines"/>
+        <NamedIndividual IRI="Project_TrustCalibration"/>
+        <NamedIndividual IRI="Tool_TrustAssessment"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasComponent"/>
+        <NamedIndividual IRI="Project_TrustCalibration"/>
+        <NamedIndividual IRI="Component_EEGAnalysis"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasDataset"/>
+        <NamedIndividual IRI="Project_TrustCalibration"/>
+        <NamedIndividual IRI="Dataset_CXDCorpus"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasTrustCalibrationDimension"/>
+        <NamedIndividual IRI="Project_TrustCalibration"/>
+        <NamedIndividual IRI="Trust_Calibrated"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasTrustCalibrationDimension"/>
+        <NamedIndividual IRI="Project_TrustCalibration"/>
+        <NamedIndividual IRI="Trust_Over"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasTrustCalibrationDimension"/>
+        <NamedIndividual IRI="Project_TrustCalibration"/>
+        <NamedIndividual IRI="Trust_Under"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="examines"/>
+        <NamedIndividual IRI="Scenario1_DrugDiscovery"/>
+        <NamedIndividual IRI="Tool_DrugDiscoveryAI"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasComponent"/>
+        <NamedIndividual IRI="Scenario1_DrugDiscovery"/>
+        <NamedIndividual IRI="Component_DataSynthesisAI"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasComponent"/>
+        <NamedIndividual IRI="Scenario1_DrugDiscovery"/>
+        <NamedIndividual IRI="Component_LiteratureReviewAI"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasComponent"/>
+        <NamedIndividual IRI="Scenario1_DrugDiscovery"/>
+        <NamedIndividual IRI="Component_NetworkAnalysisAI"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasOutcomeMeasure"/>
+        <NamedIndividual IRI="Scenario1_DrugDiscovery"/>
+        <NamedIndividual IRI="Measure_DrugEfficacy"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasOutcomeMeasure"/>
+        <NamedIndividual IRI="Scenario1_DrugDiscovery"/>
+        <NamedIndividual IRI="Measure_ScientificRobustness"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="examines"/>
+        <NamedIndividual IRI="Scenario2_AlexLearning"/>
+        <NamedIndividual IRI="Tool_LearningRobot"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasComponent"/>
+        <NamedIndividual IRI="Scenario2_AlexLearning"/>
+        <NamedIndividual IRI="Component_ObservationCollection"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasComponent"/>
+        <NamedIndividual IRI="Scenario2_AlexLearning"/>
+        <NamedIndividual IRI="Component_RobotInterface"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasOutcomeMeasure"/>
+        <NamedIndividual IRI="Scenario2_AlexLearning"/>
+        <NamedIndividual IRI="Measure_LearningOutcome"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasOutcomeMeasure"/>
+        <NamedIndividual IRI="Scenario2_AlexLearning"/>
+        <NamedIndividual IRI="Measure_Motivation"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasResearchDesign"/>
+        <NamedIndividual IRI="Scenario2_AlexLearning"/>
+        <NamedIndividual IRI="Design_CollaborativeLearning"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="usedBy"/>
+        <NamedIndividual IRI="Scenario2_AlexLearning"/>
+        <NamedIndividual IRI="User_Alex"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="usedBy"/>
+        <NamedIndividual IRI="Scenario2_AlexLearning"/>
+        <NamedIndividual IRI="User_EducationalTherapist"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="usedBy"/>
+        <NamedIndividual IRI="Scenario2_AlexLearning"/>
+        <NamedIndividual IRI="User_RemedialTeacher"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="examines"/>
+        <NamedIndividual IRI="Scenario3_RobotMediatedLearning"/>
+        <NamedIndividual IRI="Tool_CoordinatingRobot"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasComponent"/>
+        <NamedIndividual IRI="Scenario3_RobotMediatedLearning"/>
+        <NamedIndividual IRI="Component_AdaptiveLearning"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasComponent"/>
+        <NamedIndividual IRI="Scenario3_RobotMediatedLearning"/>
+        <NamedIndividual IRI="Component_EmpathicAI"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasComponent"/>
+        <NamedIndividual IRI="Scenario3_RobotMediatedLearning"/>
+        <NamedIndividual IRI="Component_MultimodalPresentation"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasComponent"/>
+        <NamedIndividual IRI="Scenario3_RobotMediatedLearning"/>
+        <NamedIndividual IRI="Component_TeamCoordination"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasOutcomeMeasure"/>
+        <NamedIndividual IRI="Scenario3_RobotMediatedLearning"/>
+        <NamedIndividual IRI="Measure_ChildConfidence"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasOutcomeMeasure"/>
+        <NamedIndividual IRI="Scenario3_RobotMediatedLearning"/>
+        <NamedIndividual IRI="Measure_TeamSatisfaction"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="usedBy"/>
+        <NamedIndividual IRI="Scenario3_RobotMediatedLearning"/>
+        <NamedIndividual IRI="User_Child"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="usedBy"/>
+        <NamedIndividual IRI="Scenario3_RobotMediatedLearning"/>
+        <NamedIndividual IRI="User_Parents"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="usedBy"/>
+        <NamedIndividual IRI="Tool_BrainAgePredictor"/>
+        <NamedIndividual IRI="User_Neurologists"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="usesModel"/>
+        <NamedIndividual IRI="Tool_BrainAgePredictor"/>
+        <NamedIndividual IRI="Model_BrainAgeDNN"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasMemorySystem"/>
+        <NamedIndividual IRI="Tool_CDLM"/>
+        <NamedIndividual IRI="Memory_GraphBased"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="usedBy"/>
+        <NamedIndividual IRI="Tool_CDLM"/>
+        <NamedIndividual IRI="User_Patients"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasComponent"/>
+        <NamedIndividual IRI="Tool_CoordinatingRobot"/>
+        <NamedIndividual IRI="Component_AdaptiveLearning"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasComponent"/>
+        <NamedIndividual IRI="Tool_CoordinatingRobot"/>
+        <NamedIndividual IRI="Component_EmpathicAI"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasComponent"/>
+        <NamedIndividual IRI="Tool_CoordinatingRobot"/>
+        <NamedIndividual IRI="Component_MultimodalPresentation"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasComponent"/>
+        <NamedIndividual IRI="Tool_CoordinatingRobot"/>
+        <NamedIndividual IRI="Component_TeamCoordination"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="usedBy"/>
+        <NamedIndividual IRI="Tool_CoordinatingRobot"/>
+        <NamedIndividual IRI="User_Child"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="usedBy"/>
+        <NamedIndividual IRI="Tool_CoordinatingRobot"/>
+        <NamedIndividual IRI="User_Parents"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasComponent"/>
+        <NamedIndividual IRI="Tool_DrugDiscoveryAI"/>
+        <NamedIndividual IRI="Component_DataSynthesisAI"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasComponent"/>
+        <NamedIndividual IRI="Tool_DrugDiscoveryAI"/>
+        <NamedIndividual IRI="Component_LiteratureReviewAI"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasComponent"/>
+        <NamedIndividual IRI="Tool_DrugDiscoveryAI"/>
+        <NamedIndividual IRI="Component_NetworkAnalysisAI"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="usedBy"/>
+        <NamedIndividual IRI="Tool_DrugDiscoveryAI"/>
+        <NamedIndividual IRI="User_Scientists"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasMemorySystem"/>
+        <NamedIndividual IRI="Tool_GraphMemo"/>
+        <NamedIndividual IRI="Memory_GraphMemo"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasComponent"/>
+        <NamedIndividual IRI="Tool_HILL"/>
+        <NamedIndividual IRI="Component_KnowledgeDistillation"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasComponent"/>
+        <NamedIndividual IRI="Tool_HILL"/>
+        <NamedIndividual IRI="Component_LatentSpaceVisualization"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="usedBy"/>
+        <NamedIndividual IRI="Tool_HILL"/>
+        <NamedIndividual IRI="User_MLPractitioners"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="usesModel"/>
+        <NamedIndividual IRI="Tool_HILL"/>
+        <NamedIndividual IRI="Model_CIFAR10Classifier"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="usesModel"/>
+        <NamedIndividual IRI="Tool_HILL"/>
+        <NamedIndividual IRI="Model_PAMAP2Classifier"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasComponent"/>
+        <NamedIndividual IRI="Tool_LearningRobot"/>
+        <NamedIndividual IRI="Component_ObservationCollection"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="hasComponent"/>
+        <NamedIndividual IRI="Tool_LearningRobot"/>
+        <NamedIndividual IRI="Component_RobotInterface"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="usedBy"/>
+        <NamedIndividual IRI="Tool_LearningRobot"/>
+        <NamedIndividual IRI="User_Alex"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="usedBy"/>
+        <NamedIndividual IRI="Tool_LearningRobot"/>
+        <NamedIndividual IRI="User_EducationalTherapist"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="usedBy"/>
+        <NamedIndividual IRI="Tool_LearningRobot"/>
+        <NamedIndividual IRI="User_RemedialTeacher"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="usesModel"/>
+        <NamedIndividual IRI="Tool_TrustAssessment"/>
+        <NamedIndividual IRI="Model_ExplainableBoosting"/>
+    </ObjectPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="hasAccuracy"/>
+        <NamedIndividual IRI="Model_BrainAgeDNN"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">3.57</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="hasAccuracy"/>
+        <NamedIndividual IRI="Model_CIFAR10Classifier"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">87.3</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="hasF1Score"/>
+        <NamedIndividual IRI="Model_ExplainableBoosting"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">0.59</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="hasAccuracy"/>
+        <NamedIndividual IRI="Model_PAMAP2Classifier"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">75.0</Literal>
+    </DataPropertyAssertion>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="authorOf"/>
+        <ObjectProperty IRI="writtenBy"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="hasParticipant"/>
+        <ObjectProperty IRI="participatesIn"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="usedBy"/>
+        <ObjectProperty IRI="usesTool"/>
+    </InverseObjectProperties>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="authorOf"/>
+        <Class IRI="Author"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="examines"/>
+        <Class IRI="ResearchProject"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="hasComponent"/>
+        <Class IRI="Tool"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="hasDataset"/>
+        <Class IRI="ResearchProject"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="hasMainSubject"/>
+        <Class IRI="Article"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="hasMemorySystem"/>
+        <Class IRI="ArtificialAgent"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="hasOutcomeMeasure"/>
+        <Class IRI="ResearchProject"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="hasParticipant"/>
+        <Class IRI="ResearchProject"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="hasResearchDesign"/>
+        <Class IRI="ResearchProject"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="hasTrustCalibrationDimension"/>
+        <Class IRI="ResearchProject"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="investigatesTechnique"/>
+        <Class IRI="ResearchProject"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="participatesIn"/>
+        <Class IRI="Participant"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="usedBy"/>
+        <Class IRI="Tool"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="usesModel"/>
+        <Class IRI="Tool"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="usesTool"/>
+        <Class IRI="EndUser"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="writtenBy"/>
+        <Class IRI="Article"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="writtenIn"/>
+        <Class IRI="Article"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="authorOf"/>
+        <Class IRI="Article"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="examines"/>
+        <Class IRI="Tool"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="hasComponent"/>
+        <Class IRI="TechnicalComponent"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="hasDataset"/>
+        <Class IRI="Dataset"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="hasMainSubject"/>
+        <Class IRI="ResearchProject"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="hasMemorySystem"/>
+        <Class IRI="MemorySystem"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="hasOutcomeMeasure"/>
+        <Class IRI="OutcomeMeasure"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="hasParticipant"/>
+        <Class IRI="Participant"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="hasResearchDesign"/>
+        <Class IRI="ResearchDesign"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="hasTrustCalibrationDimension"/>
+        <Class IRI="TrustCalibrationDimension"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="investigatesTechnique"/>
+        <Class IRI="RadiotherapyTechnique"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="participatesIn"/>
+        <Class IRI="ResearchProject"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="usedBy"/>
+        <Class IRI="EndUser"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="usesModel"/>
+        <Class IRI="Model"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="usesTool"/>
+        <Class IRI="Tool"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="writtenBy"/>
+        <Class IRI="Author"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="writtenIn"/>
+        <Class IRI="Country"/>
+    </ObjectPropertyRange>
+    <DataPropertyDomain>
+        <DataProperty IRI="hasAccuracy"/>
+        <Class IRI="Model"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="hasF1Score"/>
+        <Class IRI="Model"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="hasAccuracy"/>
+        <Datatype abbreviatedIRI="xsd:decimal"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="hasF1Score"/>
+        <Datatype abbreviatedIRI="xsd:decimal"/>
+    </DataPropertyRange>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>AIComponent</IRI>
+        <Literal xml:lang="en">AI Component</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>Agent</IRI>
+        <Literal xml:lang="en">An autonomous entity capable of having roles, goals, and capabilities.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Agent</IRI>
+        <Literal xml:lang="en">Agent</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Article</IRI>
+        <Literal xml:lang="en">Article</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:exactMatch"/>
+        <IRI>Article</IRI>
+        <IRI>http://www.wikidata.org/entity/Q191067</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>ArtificialAgent</IRI>
+        <Literal xml:lang="en">An artificial or computational agent (robot, software, etc.).</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>ArtificialAgent</IRI>
+        <Literal xml:lang="en">Artificial Agent</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Author</IRI>
+        <Literal xml:lang="en">Author</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:exactMatch"/>
+        <IRI>Author</IRI>
+        <IRI>http://www.wikidata.org/entity/Q482980</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Author_AbdullahTutul</IRI>
+        <Literal xml:lang="en">Abdullah Aman Tutul</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Author_AldoTestino</IRI>
+        <Literal xml:lang="en">Aldo Testino</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Author_AlessandraRetico</IRI>
+        <Literal xml:lang="en">Alessandra Retico</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Author_AngelaLombardi</IRI>
+        <Literal xml:lang="en">Angela Lombardi</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Author_AntoninoFormuso</IRI>
+        <Literal xml:lang="en">Antonino Formuso</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Author_BoZhou</IRI>
+        <Literal xml:lang="en">Bo Zhou</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Author_CamillaScapicchio</IRI>
+        <Literal xml:lang="en">Camilla Scapicchio</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Author_CarmeloArdito</IRI>
+        <Literal xml:lang="en">Carmelo Ardito</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Author_ChaohuiGuo</IRI>
+        <Literal xml:lang="en">Chaohui Guo</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Author_ChenxuHao</IRI>
+        <Literal xml:lang="en">Chenxu Hao</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Author_DanielGeissler</IRI>
+        <Literal xml:lang="en">Daniel Geissler</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Author_DavidHabusch</IRI>
+        <Literal xml:lang="en">David Habusch</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Author_DavideDellAnna</IRI>
+        <Literal xml:lang="en">Davide Dell&apos;Anna</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Author_EnricoMazzoni</IRI>
+        <Literal xml:lang="en">Enrico Mazzoni</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Author_EugenioDiSciascio</IRI>
+        <Literal xml:lang="en">Eugenio Di Sciascio</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Author_GiuseppeFasano</IRI>
+        <Literal xml:lang="en">Giuseppe Fasano</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Author_JakobKarolus</IRI>
+        <Literal xml:lang="en">Jakob Karolus</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Author_JasperVanDerWaa</IRI>
+        <Literal xml:lang="en">Jasper van der Waa</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Author_JuliaHirschberg</IRI>
+        <Literal xml:lang="en">Julia Hirschberg</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Author_LarsKrupp</IRI>
+        <Literal xml:lang="en">Lars Krupp</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Author_LivZiegfeld</IRI>
+        <Literal xml:lang="en">Liv Ziegfeld</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Author_MariaDeBonis</IRI>
+        <Literal xml:lang="en">Maria Luigia Natalia De Bonis</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Author_MarkNeerincx</IRI>
+        <Literal xml:lang="en">Mark Neerincx</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Author_MatteoFabbri</IRI>
+        <Literal xml:lang="en">Matteo Fabbri</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Author_MichelKlein</IRI>
+        <Literal xml:lang="en">Michel C.A. Klein</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Author_MyrtheTielman</IRI>
+        <Literal xml:lang="en">Myrthe L. Tielman</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Author_PaulLukowicz</IRI>
+        <Literal xml:lang="en">Paul Lukowicz</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Author_SarahLevitan</IRI>
+        <Literal xml:lang="en">Sarah Ita Levitan</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Author_ShihanWang</IRI>
+        <Literal xml:lang="en">Shihan Wang</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Author_SilviaArezzini</IRI>
+        <Literal xml:lang="en">Silvia Arezzini</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Author_SimoneLossano</IRI>
+        <Literal xml:lang="en">Simone Lossano</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Author_TheodoraChaspari</IRI>
+        <Literal xml:lang="en">Theodora Chaspari</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Author_TommasoDiNoia</IRI>
+        <Literal xml:lang="en">Tommaso Di Noia</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Author_VishalBanwari</IRI>
+        <Literal xml:lang="en">Vishal Banwari</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>BrainAgePredictionModel</IRI>
+        <Literal xml:lang="en">Brain Age Prediction Model</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Component_AdaptiveLearning</IRI>
+        <Literal xml:lang="en">Adaptive Learning</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Component_DNN</IRI>
+        <Literal xml:lang="en">Deep Neural Network</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Component_DSS</IRI>
+        <Literal xml:lang="en">Decision Support System</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Component_DataSynthesisAI</IRI>
+        <Literal xml:lang="en">Data Synthesis AI</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Component_EEGAnalysis</IRI>
+        <Literal xml:lang="en">EEG Analysis</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Component_EmpathicAI</IRI>
+        <Literal xml:lang="en">Empathic AI</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Component_GenerativeAI</IRI>
+        <Literal xml:lang="en">Generative AI</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Component_GraphMemory</IRI>
+        <Literal xml:lang="en">Graph-Based Memory</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Component_KnowledgeDistillation</IRI>
+        <Literal xml:lang="en">Knowledge Distillation</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Component_KnowledgeGraph</IRI>
+        <Literal xml:lang="en">Knowledge Graphs</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Component_LatentSpaceVisualization</IRI>
+        <Literal xml:lang="en">Latent Space Visualization</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Component_LiteratureReviewAI</IRI>
+        <Literal xml:lang="en">Literature Review AI</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Component_MultimodalPresentation</IRI>
+        <Literal xml:lang="en">Multimodal Presentation</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Component_NetworkAnalysisAI</IRI>
+        <Literal xml:lang="en">Network Analysis AI</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Component_ObservationCollection</IRI>
+        <Literal xml:lang="en">Observation Collection</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Component_RecommenderSystem</IRI>
+        <Literal xml:lang="en">Recommender System</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Component_ReinforcementLearning</IRI>
+        <Literal xml:lang="en">Reinforcement Learning</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Component_RobotInterface</IRI>
+        <Literal xml:lang="en">Robot Interface</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Component_SHAP</IRI>
+        <Literal xml:lang="en">SHAP Explainability</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Component_SupervisedLearning</IRI>
+        <Literal xml:lang="en">Supervised Learning</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Component_TeamCoordination</IRI>
+        <Literal xml:lang="en">Team Coordination</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Component_WebInterface</IRI>
+        <Literal xml:lang="en">Web Interface</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Country</IRI>
+        <Literal xml:lang="en">Country</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:exactMatch"/>
+        <IRI>Country</IRI>
+        <IRI>http://www.wikidata.org/entity/Q6256</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Country_Germany</IRI>
+        <Literal xml:lang="en">Germany</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Country_Italy</IRI>
+        <Literal xml:lang="en">Italy</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Country_Netherlands</IRI>
+        <Literal xml:lang="en">Netherlands</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Country_USA</IRI>
+        <Literal xml:lang="en">United States</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Dataset</IRI>
+        <Literal xml:lang="en">Dataset</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Dataset_CIFAR10</IRI>
+        <Literal xml:lang="en">CIFAR-10 Image Dataset</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Dataset_CXDCorpus</IRI>
+        <Literal xml:lang="en">Columbia X-Cultural Deception Corpus</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Dataset_LongMemo5</IRI>
+        <Literal xml:lang="en">LongMemo5 Benchmark Dataset</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Dataset_PAMAP2</IRI>
+        <Literal xml:lang="en">PAMAP2 Physical Activity Monitoring Dataset</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Design_CollaborativeLearning</IRI>
+        <Literal xml:lang="en">Collaborative Learning Design</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Design_FocusGroup</IRI>
+        <Literal xml:lang="en">Focus Group</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Design_Questionnaire_NASATLX</IRI>
+        <Literal xml:lang="en">NASA-TLX Questionnaire</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Design_Questionnaire_UMUX</IRI>
+        <Literal xml:lang="en">UMUX-Lite Questionnaire</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Design_ThinkAloud</IRI>
+        <Literal xml:lang="en">Think-Aloud Protocol</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Design_UserStudy</IRI>
+        <Literal xml:lang="en">User Study</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Design_ValueSensitive</IRI>
+        <Literal xml:lang="en">Value-Sensitive Design</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>EEGFeature</IRI>
+        <Literal xml:lang="en">EEG Feature</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>EndUser</IRI>
+        <Literal xml:lang="en">End User</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>GraphMemorySystem</IRI>
+        <Literal xml:lang="en">Graph-Based Memory System</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>HumanAgent</IRI>
+        <Literal xml:lang="en">A human participant in the hybrid intelligence system.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>HumanAgent</IRI>
+        <Literal xml:lang="en">Human Agent</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>HumanCenteredDesign</IRI>
+        <Literal xml:lang="en">Human-Centered Design</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>MachineLearning</IRI>
+        <Literal xml:lang="en">Machine Learning</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Measure_ChildConfidence</IRI>
+        <Literal xml:lang="en">Child Confidence</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Measure_ClinicalOutcomes</IRI>
+        <Literal xml:lang="en">Enhanced Clinical Outcomes</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Measure_DrugEfficacy</IRI>
+        <Literal xml:lang="en">Drug Efficacy</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Measure_Interpretability</IRI>
+        <Literal xml:lang="en">Interpretability</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Measure_LearningOutcome</IRI>
+        <Literal xml:lang="en">Learning Outcome</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Measure_LifestyleManagement</IRI>
+        <Literal xml:lang="en">Enhanced Lifestyle Management</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Measure_ModelAccuracy</IRI>
+        <Literal xml:lang="en">Model Accuracy</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Measure_Motivation</IRI>
+        <Literal xml:lang="en">Student Motivation</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Measure_ScientificRobustness</IRI>
+        <Literal xml:lang="en">Scientific Robustness</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Measure_TeamSatisfaction</IRI>
+        <Literal xml:lang="en">Team Satisfaction</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Measure_Usability</IRI>
+        <Literal xml:lang="en">Usability</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>MemorySystem</IRI>
+        <Literal xml:lang="en">Memory System</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Memory_GraphBased</IRI>
+        <Literal xml:lang="en">Graph-Based Memory System</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Memory_GraphMemo</IRI>
+        <Literal xml:lang="en">GraphMemo Instance</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Model</IRI>
+        <Literal xml:lang="en">AI Model</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Model_BrainAgeDNN</IRI>
+        <Literal xml:lang="en">Deep Neural Network for Brain Age Prediction</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Model_CIFAR10Classifier</IRI>
+        <Literal xml:lang="en">CIFAR-10 CNN Classifier</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Model_ExplainableBoosting</IRI>
+        <Literal xml:lang="en">Explainable Boosting Machine (EBM)</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Model_PAMAP2Classifier</IRI>
+        <Literal xml:lang="en">PAMAP2 CNN Classifier</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>OutcomeMeasure</IRI>
+        <Literal xml:lang="en">Outcome Measure</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Paper1_BrainAgePrediction</IRI>
+        <Literal xml:lang="en">Explainable AI for Brain Age Prediction: Design, Implementation, and Formative Evaluation of an Interactive Tool (FAIA250643)</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Paper2_SocialAI</IRI>
+        <Literal xml:lang="en">Social AI for a Healthier Lifestyle: Four Competencies to Manage and Prevent Chronic Diseases (FAIA250649)</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Paper3_Radiotherapy</IRI>
+        <Literal xml:lang="en">Human-AI Framework to Investigate New Promising Oncological Radiotherapy Techniques (FAIA250651)</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Paper4_Recommendations</IRI>
+        <Literal xml:lang="en">A Classification Framework for Algorithmic Recommendations: System, Agent, Patient (FAIA250661)</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Paper5_TrustEEG</IRI>
+        <Literal xml:lang="en">Detecting Trust Calibration Traits in AI with EEG Signals for Speech Deception (FAIA250631)</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Paper6_ChatbotMemory</IRI>
+        <Literal xml:lang="en">Towards Chatbots That Know Their Users: A Comparative Study of Memory Systems and Benchmark Dataset (FAIA250662)</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Paper7_HILL</IRI>
+        <Literal xml:lang="en">Human in the Latent Loop (HILL): Interactively Guiding Model Training Through Human Intuition (FAIA250621)</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Participant</IRI>
+        <Literal xml:lang="en">Participant</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Project_BrainAgePrediction</IRI>
+        <Literal xml:lang="en">Explainable AI for Brain Age Prediction</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Project_HILL</IRI>
+        <Literal xml:lang="en">Human in the Latent Loop (HILL)</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Project_LifestyleManagement</IRI>
+        <Literal xml:lang="en">Social AI for Chronic Disease Lifestyle Management</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Project_MemorySystems</IRI>
+        <Literal xml:lang="en">Graph-Based Memory Systems for Long-Term Chatbots</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Project_RadiotherapyResearch</IRI>
+        <Literal xml:lang="en">Human-AI Framework for Radiotherapy Research</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Project_SAPFramework</IRI>
+        <Literal xml:lang="en">SAP Classification Framework for Algorithmic Recommendations</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Project_TrustCalibration</IRI>
+        <Literal xml:lang="en">Detecting Trust Calibration Traits in AI with EEG Signals</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Questionnaire</IRI>
+        <Literal xml:lang="en">Questionnaire</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>RadiotherapyTechnique</IRI>
+        <Literal xml:lang="en">Radiotherapy Technique</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>ResearchDesign</IRI>
+        <Literal xml:lang="en">Research Design</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>ResearchProject</IRI>
+        <Literal xml:lang="en">Research Project</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Scenario1_DrugDiscovery</IRI>
+        <Literal xml:lang="en">AI-Assisted Drug Discovery for Neurodegeneration</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Scenario2_AlexLearning</IRI>
+        <Literal xml:lang="en">Alex Learning Support Team</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Scenario3_RobotMediatedLearning</IRI>
+        <Literal xml:lang="en">Robot-Mediated Learning Coordination</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>TechnicalComponent</IRI>
+        <Literal xml:lang="en">Technical Component</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Technique_FLASH</IRI>
+        <Literal xml:lang="en">FLASH Radiotherapy</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Technique_Minibeam</IRI>
+        <Literal xml:lang="en">Minibeam Radiotherapy</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Tool</IRI>
+        <Literal xml:lang="en">Tool</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Tool_BrainAgePredictor</IRI>
+        <Literal xml:lang="en">Brain Age Predictor Web Tool</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Tool_CDLM</IRI>
+        <Literal xml:lang="en">Chronic Disease Lifestyle Management System</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Tool_CoordinatingRobot</IRI>
+        <Literal xml:lang="en">Coordinating Learning Robot</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Tool_DrugDiscoveryAI</IRI>
+        <Literal xml:lang="en">AI System for Drug Discovery</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Tool_GraphMemo</IRI>
+        <Literal xml:lang="en">GraphMemo Memory System</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Tool_HILL</IRI>
+        <Literal xml:lang="en">HILL Interactive Framework</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Tool_LearningRobot</IRI>
+        <Literal xml:lang="en">Educational Support Robot</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Tool_RadiotherapyFramework</IRI>
+        <Literal xml:lang="en">AI Framework for Radiotherapy Research</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Tool_SAPFramework</IRI>
+        <Literal xml:lang="en">SAP Classification Framework</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Tool_TrustAssessment</IRI>
+        <Literal xml:lang="en">EEG-Based Trust Assessment System</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>TrustCalibrationDimension</IRI>
+        <Literal xml:lang="en">Trust Calibration Dimension</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Trust_Calibrated</IRI>
+        <Literal xml:lang="en">Calibrated Trust</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Trust_Over</IRI>
+        <Literal xml:lang="en">Over-Trust</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>Trust_Under</IRI>
+        <Literal xml:lang="en">Under-Trust</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>User_MLPractitioners</IRI>
+        <Literal xml:lang="en">Machine Learning Practitioners</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>User_Neurologists</IRI>
+        <Literal xml:lang="en">Neurologists</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>User_Patients</IRI>
+        <Literal xml:lang="en">Patients</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>User_Scientists</IRI>
+        <Literal xml:lang="en">Scientists</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>XAI</IRI>
+        <Literal xml:lang="en">Explainable AI</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>examines</IRI>
+        <Literal xml:lang="en">examines</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>hasAccuracy</IRI>
+        <Literal xml:lang="en">has accuracy</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>hasComponent</IRI>
+        <Literal xml:lang="en">has component</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>hasDataset</IRI>
+        <Literal xml:lang="en">has dataset</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>hasF1Score</IRI>
+        <Literal xml:lang="en">has F1 score</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>hasMainSubject</IRI>
+        <Literal xml:lang="en">has main subject</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:exactMatch"/>
+        <IRI>hasMainSubject</IRI>
+        <IRI>http://www.wikidata.org/prop/direct/P921</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>hasMemorySystem</IRI>
+        <Literal xml:lang="en">has memory system</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>hasOutcomeMeasure</IRI>
+        <Literal xml:lang="en">has outcome measure</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>hasResearchDesign</IRI>
+        <Literal xml:lang="en">has research design</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>hasTrustCalibrationDimension</IRI>
+        <Literal xml:lang="en">has trust calibration dimension</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>investigatesTechnique</IRI>
+        <Literal xml:lang="en">investigates technique</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>participatesIn</IRI>
+        <Literal xml:lang="en">participates in</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>usedBy</IRI>
+        <Literal xml:lang="en">used by</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>usesModel</IRI>
+        <Literal xml:lang="en">uses model</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>writtenBy</IRI>
+        <Literal xml:lang="en">written by</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:exactMatch"/>
+        <IRI>writtenBy</IRI>
+        <IRI>http://www.wikidata.org/prop/direct/P50</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>writtenIn</IRI>
+        <Literal xml:lang="en">written in country</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:exactMatch"/>
+        <IRI>writtenIn</IRI>
+        <IRI>http://www.wikidata.org/prop/direct/P495</IRI>
+    </AnnotationAssertion>
+</Ontology>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
